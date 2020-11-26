@@ -46,16 +46,22 @@ Conéctese a la pasarela desde el navegador https://[DIRECCION IP]:4000/ , vera 
 ![pagina-inicial](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/login.png)
 
 Use las credenciales que creó en pasos anteriores, el sistema ingresa y pedirá el ancla de configuración inicial:
-
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/login2.png)
+<p align="center">
+  <img width="689" height="578" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/login2.png">
+</p>
 
 El ancla de configuración inicial contiene los parámetros de inicio definidos en el servidor central. Esta información, guardada en un archivo XML conocido como ancla de configuración’ para ambiente de Pruebas o Producción.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/ancla.png)
+<p align="center">
+  <img width="689" height="578" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/ancla.png">
+</p>
 
 Descargue, guarde este archivo en su máquina y luego regrese a la página de configuración de su pasarela para que pueda importar el ancla de configuración inicial.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/importar-ancla.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/importar-ancla.png">
+</p>
+
 
 Una vez importada el ancla parecerá un formulario que debe ser completado de la siguiente forma:
 
@@ -66,18 +72,25 @@ Una vez importada el ancla parecerá un formulario que debe ser completado de la
 * Presionar 'Continuar', para guardar los cambios y entrar por primera vez.
 
 Tal como lo muestra la siguiente imagen:
-
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/datos.png)
+<p align="center">
+  <img width="689" height="578" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/datos.png">
+</p>
 
 * Una vez dentro, desde el Menú Principal, seleccionar 'Parámetros del Sistema' en la sección 'Servicios de Sellado de Tiempo', presione el botón 'agregar' para usar el servicio de sellado de tiempo.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/parametros.PNG)
+<p align="center">
+  <img width="689" height="450" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/parametros.PNG">
+</p>
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/parametros2.PNG)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/parametros2.PNG">
+</p>
 
 * En la parte superior de la pantalla tendrá una aviso que le indica que necesita ingresar su número PIN, presiónelo e ingrese el código que ingreso en la pantalla inicial. Edite el archivo '/etc/xroad/autologin' en su servidor con su nuevo PIN para que evitar ingresarlo manulamente.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/pin.PNG)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/pin.PNG">
+</p>
 
 ## Registrar Pasarela
 
@@ -85,42 +98,59 @@ Para terminar, es necesario registrar nuestra pasarela para que pueda unirse a l
 
 Para iniciar este registro ingrese a la sección de 'Llaves y certificados' y genere las solicitudes de registro siguientes usando los datos de su institución.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/registro.PNG)
+<p align="center">
+  <img width="689" height="350" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/registro.PNG">
+</p>
+
 
 * Certificado de Autorización - Este certificado será utilizado por las instituciones miembro de la red Tenoli para identificar a su pasarela. Para crearlo debe presionar el botón 'Generar Llave',y asignaremos una etiqueta que lo identifique.
 
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarllave.PNG">
+</p>
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarllave.PNG)
 
 * Luego el botón 'Generar CSR', y en el recuadro a continuación: Seleccione 'Autorizar' en el menu Uso, luego la autoridad "certificadora raíz" y finalmente elija Formato CSR "PEM" 
-
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarPeticion.PNG)
-
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarPeticion.PNG">
+</p>
 
 * Al presionar el botón OK para avanzar al siguiente paso. En el segundo recuadro, ingrese el nombre de su institución y el nombre de dominio que usara su pasarela, ej: tenoli.minec.gob.sv
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarPeticion2.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarPeticion2.png">
+</p>
 
 * Certificado de Firma - Este certificado será utilizado por su pasarela para firmar mensajes. Para crearlo debe presionar el botón 'Generar Llave'
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarFirma.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarFirma.png">
+</p>
 
 * Luego el botón 'Generar CSR', y en el recuadro a continuación: Seleccione 'Firmar' en el menu Uso, la autoridad "certificadora raíz" y elija y Formato CSR "PEM" antes de presionar el botón OK para avanzar al siguiente paso. En el segundo recuadro, ingrese el nombre de su institución.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarcsr.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarcsr.png">
+</p>
 
 para avanzar al siguiente paso. En el segundo recuadro, ingrese el nombre de su institución.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarcsr2.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/generarcsr2.png">
+</p>
 
 El sistema genera y descarga automáticamente las peticiones de certificados a su máquina, estas deberán ser enviadas al correo dquijada@presidencia.gob.sv. Una vez procesadas las solicitudes, se entregarán los certificados para que pueda finalizar el registro.
 
 ## Finalizar Registro
 Usando los certificados que recibió, ingrese a su pasarela, seleccione la opción 'Llaves y certificados', presione el botón 'importar certificado' y luego importe sus certificados de Firma y Autorización.
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/importarcert.png">
+</p>
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/importarcert.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/importarcert2.png">
+</p>
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/importarcert2.png)
 
 Al importar el certificado de Firma se habilita el botón 'activar', asegurese de marcarlo como "Activo".
 
@@ -128,11 +158,15 @@ Con el certificado de Identidad, una vez importado, deberá realizarse el regist
 
 Una vez la administración central de Tenoli autorice el registro, el estado cambiará a 'registrado'
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/registrado.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/registrado.png">
+</p>
 
 Es importante verificar que la página de diagnóstico, desde el menú principal, no muestre errores. Si aparece algún error (indicador rojo) revise el Firewall de su red, es probable que se este bloqueando alguna conexión.
 
-![](https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/diagnostico.png)
+<p align="center">
+  <img width="689" src="https://raw.githubusercontent.com/egobsv/pasarela-tenoli/master/imagenes/diagnostico.png">
+</p>
 
 Con esto queda activada nuestra pasarela dentro de la red Tenoli. Si necesita instalar varios nodos en alta disponibilidad puede leer la documentación oficial.
 
